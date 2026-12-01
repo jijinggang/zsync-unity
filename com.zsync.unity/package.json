@@ -1,0 +1,17 @@
+{
+  "name": "com.zsync.unity",
+  "version": "1.0.0",
+  "displayName": "Zsync Unity",
+  "description": "HTTP zsync client for Unity. Downloads only the missing byte ranges of a remote file using a .zsync control file.",
+  "unity": "2021.3",
+  "keywords": [
+    "zsync",
+    "cdn",
+    "patch",
+    "delta",
+    "download"
+  ],
+  "author": {
+    "name": "Zsync Unity"
+  }
+}
